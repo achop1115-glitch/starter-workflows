@@ -32,4 +32,4 @@ jobs:
         else
           git commit -m "Updating GHES workflows"
         fi
-    - run: git push
+      - run: git push
